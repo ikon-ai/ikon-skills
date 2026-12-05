@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ikon",
+  "version": "1.20261205.1048",
+  "description": "Build, run and deploy apps on IKON: install and sign in to the IKON tool, create an app, and convert an existing web app.",
+  "author": {
+    "name": "IKON",
+    "email": "support@ikonai.com",
+    "url": "https://ikonai.com"
+  },
+  "homepage": "https://ikonai.com",
+  "repository": "https://github.com/ikon-ai/ikon-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ikon",
+    "apps",
+    "csharp",
+    "ai",
+    "deploy",
+    "hosting",
+    "convert",
+    "lovable",
+    "replit",
+    "nextjs"
+  ]
+}

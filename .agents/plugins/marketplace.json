@@ -1,0 +1,20 @@
+{
+  "name": "ikon",
+  "interface": {
+    "displayName": "IKON"
+  },
+  "plugins": [
+    {
+      "name": "ikon",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ikon-ai/ikon-skills.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
