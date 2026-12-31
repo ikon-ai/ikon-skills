@@ -1,0 +1,26 @@
+{
+  "name": "ikon-studio",
+  "displayName": "IKON Studio",
+  "version": "1.20261231.1621",
+  "description": "Plan new IKON apps, ask for changes to the ones you have, and see how your apps are doing, from a chat.",
+  "author": {
+    "name": "IKON",
+    "email": "support@ikonai.com",
+    "url": "https://ikonai.com"
+  },
+  "homepage": "https://ikonai.com",
+  "repository": "https://github.com/ikon-ai/ikon-skills",
+  "license": "Apache-2.0",
+  "keywords": [
+    "ikon",
+    "apps",
+    "app builder",
+    "no code",
+    "tasks",
+    "insights"
+  ],
+  "documentationUrl": "https://github.com/ikon-ai/ikon-skills/tree/main/chat",
+  "supportUrl": "https://github.com/ikon-ai/ikon-skills/tree/main/chat#support",
+  "privacyPolicyUrl": "https://ikonai.com/legal/privacy",
+  "termsOfServiceUrl": "https://ikonai.com/legal/terms"
+}

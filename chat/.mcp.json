@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ikon-studio": {
+      "type": "http",
+      "url": "https://studio.ikon.app/api/agents/studio/mcp"
+    }
+  }
+}
